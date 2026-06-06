@@ -1,0 +1,13 @@
+tensorflow==2.15.0
+tensorflow-model-optimization
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+h5py
+torch
+learn2learn
+gym
+jupyter

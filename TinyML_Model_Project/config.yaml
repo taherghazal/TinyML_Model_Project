@@ -1,0 +1,5 @@
+data:
+  n_samples: 10000
+model:
+  input_shape: [5]
+  shots: 5
